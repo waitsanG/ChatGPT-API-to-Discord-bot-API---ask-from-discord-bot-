@@ -1,5 +1,5 @@
-MIT + No Capture + No Claude (Custom License)
-SPDX-License-Identifier: LicenseRef-MITNC-1.1-NoClaude
+MIT + No Capture + No Claude Strict (Custom License)
+SPDX-License-Identifier: LicenseRef-MITNC-1.1-NoClaude-Strict
 Source-Available License (Not OSI Open Source)
 
 Copyright (c) 2022 waitsanG
@@ -120,6 +120,12 @@ DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
 OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE
 OR OTHER DEALINGS IN THE WORK.
 
-4. NO CLAUDE ADDENDUM
+4. NO CLAUDE ADDENDUM — STRICT TOOL EXCLUSION
 
-Anthropic, PBC, its successors, assigns, controlled affiliates, and persons or systems acting on their behalf are expressly designated as Excluded Parties irrespective of their conduct under MITNC-1.1. The safe harbors and reinstatement provisions do not remove this named exclusion. The independent-user exception remains applicable. In the event of conflict, this addendum controls.
+Anthropic, PBC, its successors, assigns, controlled affiliates, and persons or systems acting on their behalf are expressly designated as Excluded Parties irrespective of their conduct under MITNC-1.1. The safe harbors and reinstatement provisions do not remove this named exclusion. For purposes of this license, "Anthropic Tools" means Claude, Claude Code, and any other AI model, agent, product, service, or automated system developed, owned, operated, or controlled by Anthropic, PBC or its controlled affiliates, including such models and systems when accessed through a third-party platform, API, intermediary, or integration.
+
+Notwithstanding Section 2(d) and any other provision of this license, no licensee, including an independent user acting solely for personal, commercial, research, or other non-Anthropic purposes, is granted permission under this license to submit, supply, or knowingly make any Covered Artifact available to an Anthropic Tool, or to use, direct, or knowingly permit an Anthropic Tool to access, read, copy, ingest, analyze, summarize, evaluate, benchmark, test, transform, modify, generate from, or otherwise process any Covered Artifact, whether remotely or through a local agent, coding environment, or tool integration. This restriction applies even to temporary session inference and applies regardless of whether the tool retains the material or uses it for training.
+
+Merely publishing or publicly hosting a Covered Artifact, without knowingly directing or authorizing such processing, does not by itself breach this addendum. Nothing in this addendum restricts conduct that applicable non-waivable law permits notwithstanding this license. The independent-user exception in Section 2(d) continues to apply to other AI services subject to its stated conditions, but does not authorize processing by Anthropic Tools.
+
+A breach of this addendum is subject to Section 2(e)'s termination and severability provisions; the named exclusion of Anthropic remains in effect irrespective of that section's cure or reinstatement provisions. In the event of conflict, this addendum controls, including over Section 2(d).
